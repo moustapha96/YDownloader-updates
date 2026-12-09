@@ -1,7 +1,7 @@
 {
-  "version": "2.3.1",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.1/YDownloader-Setup-2.3.1.exe",
-  "sha256": "0f68d5cab2ff67d9180678d3251ac6a205cfb20032833008f9c1a9980b13e977",
+  "version": "2.3.2",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.2/YDownloader-Setup-2.3.2.exe",
+  "sha256": "272ba56404c6b41601706497cc95d9e7ae1a77a93a58015076e2b6aa8835caa0",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Téléchargements plus fiables (nouvelles tentatives automatiques), bouton Réessayer, notifications de mise à jour, torrents plus résistants aux réseaux restreints."
+  "notes": "Commande de test des notifications de mise à jour (--test-maj) et correctifs."
 }
