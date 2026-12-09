@@ -1,7 +1,7 @@
 {
-  "version": "2.3.2",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.2/YDownloader-Setup-2.3.2.exe",
-  "sha256": "272ba56404c6b41601706497cc95d9e7ae1a77a93a58015076e2b6aa8835caa0",
+  "version": "2.3.3",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.3/YDownloader-Setup-2.3.3.exe",
+  "sha256": "39389a6d4337da0ae9829f1b9f4e7bc041c10c985c26f7b991c64dd00dcdd6d3",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Commande de test des notifications de mise à jour (--test-maj) et correctifs."
+  "notes": "La notification de mise à jour et l'assistant d'extension ne s'affichent qu'une seule fois."
 }
