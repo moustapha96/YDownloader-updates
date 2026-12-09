@@ -1,7 +1,7 @@
 {
-  "version": "2.3.3",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.3/YDownloader-Setup-2.3.3.exe",
-  "sha256": "39389a6d4337da0ae9829f1b9f4e7bc041c10c985c26f7b991c64dd00dcdd6d3",
+  "version": "2.3.4",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.4/YDownloader-Setup-2.3.4.exe",
+  "sha256": "0e7d2633cb6e961dbb2b40ee36da40da1c8aa3556e30c90bac999dbcb0d8d8bf",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "La notification de mise à jour et l'assistant d'extension ne s'affichent qu'une seule fois."
+  "notes": "Une seule icône dans la zone de notification (instance unique garantie) et fermeture propre de l'application avant une mise à jour."
 }
