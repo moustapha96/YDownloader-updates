@@ -1,7 +1,7 @@
 {
-  "version": "2.5.1",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.5.1/YDownloader-Setup-2.5.1.exe",
-  "sha256": "66df79af71dfa492171f15f9490ceaedfeb482128a6b58c31d9501de40ac2f8c",
+  "version": "2.6.0",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.6.0/YDownloader-Setup-2.6.0.exe",
+  "sha256": "e5eca1ba2461e306674ec5395c7147e364db3d05a945a75ccec6e540120b3269",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Nouvelle interface : liste des vidéos en cartes (playlists regroupées, statut coloré, barre de progression), couleurs claires/sombres corrigées et options repliables."
+  "notes": "Extension « comme IDM » : les téléchargements de votre navigateur (zip, exe, pdf…) sont repris par YDownloader, plus rapides et reprenables (page Fichiers). Extensions Chrome/Edge/Brave/Opera/Vivaldi et Firefox fournies. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
 }
