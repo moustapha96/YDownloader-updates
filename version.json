@@ -1,7 +1,7 @@
 {
-  "version": "2.6.1",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.6.1/YDownloader-Setup-2.6.1.exe",
-  "sha256": "f5621eddcdf7659c3d581d0bee3598796309fcda1e81775f0eb6428748e40799",
+  "version": "2.7.0",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.7.0/YDownloader-Setup-2.7.0.exe",
+  "sha256": "1932085d86d6be6851e4a81bba357734acbfd2e7bb00383a9db4611dc44aeaa6",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Nouveaux réglages (Paramètres > Téléchargements du navigateur) : activer/désactiver la prise en charge, taille minimale, types de fichiers, sites exclus, ouverture automatique de l'appli, connexions par fichier. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
+  "notes": "Nouveau : accès depuis un téléphone ou un autre appareil (Paramètres > Accès depuis un autre appareil : page web + code, désactivé par défaut), mode « PC distant » dans l'extension, paquets Firefox Android et Safari iOS. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
 }
