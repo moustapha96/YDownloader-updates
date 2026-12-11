@@ -1,7 +1,7 @@
 {
-  "version": "2.5.0",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.5.0/YDownloader-Setup-2.5.0.exe",
-  "sha256": "fd9252f81fa72e187dc39876065e47591e0415e8336ee5a6f83f12bda2e5868e",
+  "version": "2.5.1",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.5.1/YDownloader-Setup-2.5.1.exe",
+  "sha256": "66df79af71dfa492171f15f9490ceaedfeb482128a6b58c31d9501de40ac2f8c",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Liste des vidéos en cartes (playlists regroupées, statut coloré, barre de progression), couleurs de l'interface corrigées et options repliables."
+  "notes": "Nouvelle interface : liste des vidéos en cartes (playlists regroupées, statut coloré, barre de progression), couleurs claires/sombres corrigées et options repliables."
 }
