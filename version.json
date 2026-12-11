@@ -1,7 +1,7 @@
 {
-  "version": "2.6.0",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.6.0/YDownloader-Setup-2.6.0.exe",
-  "sha256": "e5eca1ba2461e306674ec5395c7147e364db3d05a945a75ccec6e540120b3269",
+  "version": "2.6.1",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.6.1/YDownloader-Setup-2.6.1.exe",
+  "sha256": "f5621eddcdf7659c3d581d0bee3598796309fcda1e81775f0eb6428748e40799",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Extension « comme IDM » : les téléchargements de votre navigateur (zip, exe, pdf…) sont repris par YDownloader, plus rapides et reprenables (page Fichiers). Extensions Chrome/Edge/Brave/Opera/Vivaldi et Firefox fournies. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
+  "notes": "Nouveaux réglages (Paramètres > Téléchargements du navigateur) : activer/désactiver la prise en charge, taille minimale, types de fichiers, sites exclus, ouverture automatique de l'appli, connexions par fichier. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
 }
