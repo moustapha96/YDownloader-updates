@@ -1,7 +1,7 @@
 {
-  "version": "2.3.4",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.3.4/YDownloader-Setup-2.3.4.exe",
-  "sha256": "0e7d2633cb6e961dbb2b40ee36da40da1c8aa3556e30c90bac999dbcb0d8d8bf",
+  "version": "2.4.0",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.4.0/YDownloader-Setup-2.4.0.exe",
+  "sha256": "3952336ec30891b03280214270f6e22d03c74caa7138b09e8ef7a1c32d045541",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Une seule icône dans la zone de notification (instance unique garantie) et fermeture propre de l'application avant une mise à jour."
+  "notes": "Nouvelle interface : barre latérale, fil d'Ariane, cartes plus claires, thème clair/sombre et liste des vidéos plus grande."
 }
