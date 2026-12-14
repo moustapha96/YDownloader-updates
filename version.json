@@ -1,7 +1,7 @@
 {
-  "version": "2.7.0",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.7.0/YDownloader-Setup-2.7.0.exe",
-  "sha256": "1932085d86d6be6851e4a81bba357734acbfd2e7bb00383a9db4611dc44aeaa6",
+  "version": "2.7.1",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.7.1/YDownloader-Setup-2.7.1.exe",
+  "sha256": "2a97aa78986236f7bb3fccebf5b4e21d944acb7f06b06ef80348d45820cde288",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Nouveau : accès depuis un téléphone ou un autre appareil (Paramètres > Accès depuis un autre appareil : page web + code, désactivé par défaut), mode « PC distant » dans l'extension, paquets Firefox Android et Safari iOS. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
+  "notes": "Correction : l'extension n'ouvre plus aucune page (« Ouvrir YDownloader.exe ? ») au démarrage du navigateur ni pour les téléchargements automatiques ; les téléchargements déjà en cours ou en pause ne sont plus touchés. Pensez à recharger l'extension dans votre navigateur après la mise à jour."
 }
