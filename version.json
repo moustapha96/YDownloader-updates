@@ -1,7 +1,7 @@
 {
-  "version": "2.7.2",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.7.2/YDownloader-Setup-2.7.2.exe",
-  "sha256": "0434bb8d53317d11ca8ceeb555e08c34b78f7ea9448f35271e28f5e64bf83983",
+  "version": "2.7.3",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.7.3/YDownloader-Setup-2.7.3.exe",
+  "sha256": "6ddac66ab44455dd811ee3e2809ecd4337d98753e55b3847f732512909748cde",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Le moteur yt-dlp se met désormais à jour tout seul en arrière-plan : plus de fenêtre « Mise à jour de yt-dlp » ni de bulle. La nouvelle version est utilisée au prochain démarrage (réglage dans Paramètres > Mises à jour)."
+  "notes": "Un clic sur « Installer dans … » ouvre le navigateur choisi et ajoute l'extension tout seul. L'écran de démarrage est centré et affiche YDownloader."
 }
