@@ -1,7 +1,7 @@
 {
-  "version": "2.7.3",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.7.3/YDownloader-Setup-2.7.3.exe",
-  "sha256": "6ddac66ab44455dd811ee3e2809ecd4337d98753e55b3847f732512909748cde",
+  "version": "2.8.0",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.8.0/YDownloader-Setup-2.8.0.exe",
+  "sha256": "27c4a6936ca9380cb5a30a71c67b98a85f9d515030ea5dae2b26ee4ef2fe1268",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Un clic sur « Installer dans … » ouvre le navigateur choisi et ajoute l'extension tout seul. L'écran de démarrage est centré et affiche YDownloader."
+  "notes": "Nouveau : lecteur vidéo intégré. Sur la page Vidéos, double-cliquez une vidéo (ou « ▶ Lire ») pour la regarder dans l'application : fichier déjà téléchargé ou vidéo YouTube en flux, sans téléchargement. « ▶ Aperçu » regarde un lien avant de le télécharger ; fenêtre détachée et plein écran disponibles."
 }
