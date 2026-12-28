@@ -1,7 +1,7 @@
 {
-  "version": "2.8.3",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.8.3/YDownloader-Setup-2.8.3.exe",
-  "sha256": "21a3d7bab10bf3726df1de457585b24975d3f9a7123e0fa21265d78f7791d7f6",
+  "version": "2.9.0",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.9.0/YDownloader-Setup-2.9.0.exe",
+  "sha256": "031caa149d0e0ecb9ecab0a00dcab8bc8be0e9eaa4b9a8c204baf508b621bda9",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Lecteur : un clic sur l'image met en pause, un autre relance la lecture ; bouton ⛶ pour le plein écran direct ; la vidéo s'arrête quand l'application est masquée dans la zone de notification."
+  "notes": "Nouveau : sous-titres dans le lecteur (bouton CC). Pistes du fichier, sous-titres YouTube, fichier .srt/.vtt/.ass voisin ou ajouté, taille et décalage réglables ; la langue choisie est mémorisée."
 }
