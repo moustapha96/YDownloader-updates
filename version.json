@@ -1,7 +1,7 @@
 {
-  "version": "2.8.0",
-  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.8.0/YDownloader-Setup-2.8.0.exe",
-  "sha256": "27c4a6936ca9380cb5a30a71c67b98a85f9d515030ea5dae2b26ee4ef2fe1268",
+  "version": "2.8.1",
+  "url": "https://github.com/moustapha96/YDownloader-updates/releases/download/v2.8.1/YDownloader-Setup-2.8.1.exe",
+  "sha256": "3d5e226dd56e5e88d20ddb918bbb1a6454131a2565fc8d736ea7252699cd1092",
   "page": "https://github.com/moustapha96/YDownloader-updates/releases/latest",
-  "notes": "Nouveau : lecteur vidéo intégré. Sur la page Vidéos, double-cliquez une vidéo (ou « ▶ Lire ») pour la regarder dans l'application : fichier déjà téléchargé ou vidéo YouTube en flux, sans téléchargement. « ▶ Aperçu » regarde un lien avant de le télécharger ; fenêtre détachée et plein écran disponibles."
+  "notes": "Lecteur : nouveau menu 🎧 pour choisir la sortie audio, et bouton « Tester le son » (bip) pour trouver où le son est envoyé."
 }
